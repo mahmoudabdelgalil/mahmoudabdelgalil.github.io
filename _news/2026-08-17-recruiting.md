@@ -1,8 +1,0 @@
----
-layout: post
-date: 2026-08-17 10:00:00-0400
-inline: true
-related_posts: false
----
-
-We are recruiting PhD students. See the [team page](/team/) for details.
