@@ -50,4 +50,4 @@ I am an Assistant Professor of Mechanical and Aerospace Engineering at the Unive
 
 My group studies how dynamical systems, from single robots to large collectives, can be steered, coordinated, and made robust in the presence of uncertainty, adversaries, and limited information. Representative problems include distribution steering, model-free and extremum-seeking control, and multi-agent coordination under adversarial interference. Our work draws on geometric control theory, optimal mass transport, and stochastic analysis, toward autonomous systems that act reliably in the physical world.
 
-**I am recruiting funded PhD students for Fall 2027.** If you have a strong mathematical background and an interest in control, optimization, or learning for autonomous systems, see the [team page](/team/) for details on how to apply.
+**I am recruiting PhD students.** If you have a strong mathematical background and an interest in control, optimization, or learning for autonomous systems, see the [team page](/team/) for details on how to apply.
